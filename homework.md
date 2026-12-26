@@ -14,3 +14,12 @@ And https://github.com/BalericaAI/SEIR-1/blob/main/weekly_lessons/weekb/weekb_ho
 
 2026 June 5th
 https://github.com/BalericaAI/SEIR-1/blob/main/weekly_lessons/weekd_VPN/test.md
+
+
+2026 Dec 26th
+
+HW: 
+
+Create a resource in AWS, Azure or GCP
+Add that resource to Active Directory/Entra ID
+Provide access to that user in the Active Directory/Entra ID
